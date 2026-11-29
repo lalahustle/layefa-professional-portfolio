@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Project enquiry form for product design and website work with Layefa Amakubukuro.">
+  <title>Project Enquiry | Layefa Amakubukuro</title>
+</head>
+<body>
+  <header>
+    <p><a href="../index.html">Layefa Amakubukuro</a></p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../services.html">Services</a></li>
+        <li><a href="../projects.html">Projects</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Project enquiry</h1>
+    <p>Use this form to outline a project you would like to discuss. Fields marked as required must be completed.</p>
+    <p><strong>Demonstration notice:</strong> This HTML-only form demonstrates form structure and browser validation. It does not send or store submissions. Do not enter confidential or sensitive information.</p>
+    <form action="#" method="get">
+      <fieldset>
+        <legend>Your contact details</legend>
+        <p>
+          <label for="full-name">Full name (required)</label><br>
+          <input type="text" id="full-name" name="full-name" autocomplete="name" minlength="2" maxlength="80" required>
+        </p>
+        <p>
+          <label for="email">Email address (required)</label><br>
+          <input type="email" id="email" name="email" autocomplete="email" maxlength="120" required>
+        </p>
+        <p>
+          <label for="telephone">Telephone number</label><br>
+          <input type="tel" id="telephone" name="telephone" autocomplete="tel" pattern="[0-9+() -]{7,20}" title="Enter 7 to 20 characters using numbers, spaces, +, parentheses or hyphens.">
+        </p>
+      </fieldset>
+      <fieldset>
+        <legend>Project information</legend>
+        <p>
+          <label for="project-area">What do you need help with? (required)</label><br>
+          <select id="project-area" name="project-area" required>
+            <option value="" selected disabled>Select a project area</option>
+            <option value="product-design">Product design / UI/UX</option>
+            <option value="website-design">Website design</option>
+            <option value="landing-page">Landing page</option>
+            <option value="other">Other</option>
+          </select>
+        </p>
+        <p>What type of project is this?</p>
+        <label><input type="radio" name="project-type" value="new-project" required> New project</label><br>
+        <label><input type="radio" name="project-type" value="existing-project"> Existing project improvement</label><br>
+        <label><input type="radio" name="project-type" value="consultation"> Consultation</label>
+        <p>Which services are you interested in?</p>
+        <label><input type="checkbox" name="services" value="research"> Product research and planning</label><br>
+        <label><input type="checkbox" name="services" value="ui-ux"> UI/UX and interface design</label><br>
+        <label><input type="checkbox" name="services" value="website"> Website or landing-page design</label><br>
+        <label><input type="checkbox" name="services" value="other"> Other</label>
+        <p>
+          <label for="project-description">Tell me a little about the project (required)</label><br>
+          <textarea id="project-description" name="project-description" rows="6" cols="40" minlength="20" maxlength="1500" required></textarea>
+        </p>
+      </fieldset>
+      <p><button type="submit">Submit enquiry</button></p>
+    </form>
+  </main>
+  <footer>
+    <p><a href="../contact.html">Contact details</a></p>
+    <p>&copy; 2026 Layefa Amakubukuro.</p>
+  </footer>
+</body>
+</html>
