@@ -126,8 +126,19 @@ The project enquiry form is an HTML demonstration. It uses native browser valida
 
 ## Testing and validation
 
-Each HTML page will be opened in a browser to check page rendering, navigation, links, images, tables and form behaviour.
+All six HTML documents were individually checked using the W3C Nu HTML Checker.
 
-All six HTML documents will be checked using the W3C Nu HTML Checker. Any relevant validation errors will be corrected, followed by another validation check.
+The validation process identified and helped resolve an HTML attribute error on the About page. After correction, the page was checked again.
 
-Browser screenshots and final W3C validation evidence will be included in the project repository after testing is completed.
+The final validation results showed **zero errors and zero warnings** for all six HTML documents.
+
+Validation evidence is available in the `validation/` directory:
+
+- `index-validation.png` — Homepage validation result.
+- `about-validation.png` — About page validation result.
+- `services-validation.png` — Services page validation result.
+- `projects-validation.png` — Projects page validation result.
+- `contact-validation.png` — Contact page validation result.
+- `application-validation.png` — Project enquiry form validation result.
+
+All six documents passed the W3C Nu HTML Checker.
